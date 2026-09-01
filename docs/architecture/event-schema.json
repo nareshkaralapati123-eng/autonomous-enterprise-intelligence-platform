@@ -1,0 +1,11 @@
+{
+  "event_type": "appointment_created",
+  "event_id": "evt-001",
+  "appointment_id": 200,
+  "customer_id": 35,
+  "service_type": "General Checkup",
+  "location": "ABC Hospital",
+  "appointment_time": "2026-09-01T15:30:00",
+  "event_time": "2026-09-01T11:50:00",
+  "appointment_fee": 100
+}
